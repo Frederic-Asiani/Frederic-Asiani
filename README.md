@@ -17,7 +17,7 @@ Mon travail associe analyse de données financières, statistique appliquée et 
 | :--- | :--- | :--- |
 | Business Intelligence | Rapport Power BI interactif | [Rapport public d’origine](https://frederic-asiani.github.io/projets/06-powerbi/) |
 | Excel & banque | Tableau de bord bancaire · synthèse agrégée anonymisée (500 clients, 20 agences ; origine des données non établie) | [Indicateurs et classeur](https://frederic-asiani.github.io/projets/05-analyse-bancaire-excel/) |
-| Économie quantitative | Politique monétaire et budgétaire en RDC · modèle VAR standard · MPRA (2020) | [Publication originale](https://mpra.ub.uni-muenchen.de/101255/) |
+| SQL & finance | SQL appliqué à la data analyse · support LaTeX personnel, révisé (32 diapositives) | [PDF révisé](https://frederic-asiani.github.io/docs/presentations/SQL-For-Data-Freddy-Asiani-2026-Revision.pdf) · [Original et sources](https://frederic-asiani.github.io/index.html#supports) |
 
 [Voir la sélection du portfolio / Featured work](https://frederic-asiani.github.io/index.html#selection) · [Portfolio EN](https://frederic-asiani.github.io/en/)
 
