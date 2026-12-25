@@ -11,14 +11,24 @@ Mon travail associe analyse de données financières, statistique appliquée et 
 
 *My work combines financial data analysis, applied statistics and quantitative economics. I am open to international opportunities in data analysis, public finance and development, subject to my professional obligations.*
 
-## Supports pédagogiques originaux / Original teaching materials
+## Trois travaux à examiner en priorité / Featured works
 
-Deux présentations signées **ASIANI MUBIALA Freddy**, conçues en LaTeX Beamer Warsaw en janvier 2026. Les fichiers d’origine sont préservés ; les notes de lecture distinguent les exemples pédagogiques des résultats professionnels et signalent des précisions méthodologiques.
+| Axe / Focus | Réalisation / Work | Accès / Evidence |
+| :--- | :--- | :--- |
+| Business Intelligence | Rapport Power BI interactif | [Rapport public d’origine](https://frederic-asiani.github.io/projets/06-powerbi/) |
+| Excel & banque | Tableau de bord bancaire · synthèse agrégée anonymisée (500 clients, 20 agences ; origine des données non établie) | [Indicateurs et classeur](https://frederic-asiani.github.io/projets/05-analyse-bancaire-excel/) |
+| Économie quantitative | Politique monétaire et budgétaire en RDC · modèle VAR standard · MPRA (2020) | [Publication originale](https://mpra.ub.uni-muenchen.de/101255/) |
+
+[Voir la sélection du portfolio / Featured work](https://frederic-asiani.github.io/index.html#selection) · [Portfolio EN](https://frederic-asiani.github.io/en/)
+
+## Supports pédagogiques / Teaching materials
+
+Deux présentations signées **ASIANI MUBIALA Freddy**, conçues en LaTeX Beamer Warsaw en janvier 2026. Les fichiers d’origine sont préservés. Les éditions révisées du 25 décembre 2026, réalisées avec assistance technique, intègrent des corrections numériques et méthodologiques ; les notes de lecture documentent les précisions. *The original French-language materials and revised editions are available separately.*
 
 | Support | Contenu | Documents |
 | :--- | :--- | :--- |
-| **SQL appliqué à la data analyse** · 42 diapositives | Modélisation relationnelle, jointures, agrégations, KPI, segmentation | [PDF original](https://frederic-asiani.github.io/docs/presentations/SQL-For-Data-Freddy-Asiani-2026.pdf) · [Source .tex](https://github.com/Frederic-Asiani/Frederic-Asiani.github.io/blob/main/docs/presentations/SQL-For-Data-Freddy-Asiani-2026.tex) |
-| **Les statistiques comme outil stratégique pour le Data Analyst** · 41 diapositives | Statistiques descriptives, probabilités, corrélation, régression et applications | [PDF original](https://frederic-asiani.github.io/docs/presentations/Stats-For-Data-Freddy-Asiani-2026.pdf) · [Source .tex](https://github.com/Frederic-Asiani/Frederic-Asiani.github.io/blob/main/docs/presentations/Stats-For-Data-Freddy-Asiani-2026.tex) |
+| **SQL appliqué à la data analyse** · 42 diapositives originales · 32 révisées | Modélisation relationnelle, jointures, agrégations, KPI, segmentation | [PDF révisé](https://frederic-asiani.github.io/docs/presentations/SQL-For-Data-Freddy-Asiani-2026-Revision.pdf) · [Source révisée](https://github.com/Frederic-Asiani/Frederic-Asiani.github.io/blob/main/docs/presentations/SQL-For-Data-Freddy-Asiani-2026-Revision.tex)<br>[PDF original](https://frederic-asiani.github.io/docs/presentations/SQL-For-Data-Freddy-Asiani-2026.pdf) · [Source originale](https://github.com/Frederic-Asiani/Frederic-Asiani.github.io/blob/main/docs/presentations/SQL-For-Data-Freddy-Asiani-2026.tex) |
+| **Les statistiques comme outil stratégique pour le Data Analyst** · 41 diapositives originales · 41 révisées | Statistiques descriptives, probabilités, corrélation, régression et applications | [PDF révisé](https://frederic-asiani.github.io/docs/presentations/Stats-For-Data-Freddy-Asiani-2026-Revision.pdf) · [Source révisée](https://github.com/Frederic-Asiani/Frederic-Asiani.github.io/blob/main/docs/presentations/Stats-For-Data-Freddy-Asiani-2026-Revision.tex)<br>[PDF original](https://frederic-asiani.github.io/docs/presentations/Stats-For-Data-Freddy-Asiani-2026.pdf) · [Source originale](https://github.com/Frederic-Asiani/Frederic-Asiani.github.io/blob/main/docs/presentations/Stats-For-Data-Freddy-Asiani-2026.tex) |
 
 [Consulter les deux supports et leurs notes de lecture](https://frederic-asiani.github.io/index.html#supports)
 
@@ -26,7 +36,7 @@ Deux présentations signées **ASIANI MUBIALA Freddy**, conçues en LaTeX Beamer
 
 - [Rapport Power BI interactif](https://frederic-asiani.github.io/projets/06-powerbi/) : lien vers le rapport public d'origine.
 - [British Airways · Tableau Public](https://public.tableau.com/views/ProjetbritishAirWays/Tableaudebord1) et [Global Tech Solutions · Tableau Public](https://public.tableau.com/views/GlobalTechSolutions_17383775965590/Tableaudebord1) : visualisations d'origine.
-- [Réseau bancaire · Excel](https://frederic-asiani.github.io/projets/05-analyse-bancaire-excel/) : synthèse agrégée anonymisée ; les données confidentielles ne sont pas publiées.
+- [Réseau bancaire · Excel](https://frederic-asiani.github.io/projets/05-analyse-bancaire-excel/) : synthèse agrégée anonymisée ; origine des données non établie, aucun registre individuel publié.
 - [Recherche et publications](https://frederic-asiani.github.io/index.html#publications) : huit travaux répertoriés sur MPRA, deux ouvrages et le profil [RePEc](https://ideas.repec.org/f/pas319.html).
 
 ## Études de cas reproductibles / Reproducible case studies
