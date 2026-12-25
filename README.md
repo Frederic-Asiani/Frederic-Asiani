@@ -15,8 +15,8 @@ Mon travail associe analyse de données financières, statistique appliquée et 
 
 | Axe / Focus | Réalisation / Work | Accès / Evidence |
 | :--- | :--- | :--- |
-| Business Intelligence | Rapport Power BI interactif | [Rapport public d’origine](https://frederic-asiani.github.io/projets/06-powerbi/) |
-| Excel & banque | Tableau de bord bancaire · synthèse agrégée anonymisée (500 clients, 20 agences ; origine des données non établie) | [Indicateurs et classeur](https://frederic-asiani.github.io/projets/05-analyse-bancaire-excel/) |
+| Business Intelligence | Rapport Power BI interactif | [Rapport public d’origine](https://frederic-asiani.github.io/projets/06-powerbi/) · [Audit qualité](https://frederic-asiani.github.io/projets/06-powerbi/#qualite) |
+| Excel & banque | Tableau de bord bancaire · synthèse agrégée anonymisée (500 clients, 20 agences ; origine des données non établie) | [Indicateurs et classeur](https://frederic-asiani.github.io/projets/05-analyse-bancaire-excel/) · [Audit qualité](https://frederic-asiani.github.io/projets/05-analyse-bancaire-excel/#qualite) |
 | SQL & finance | SQL appliqué à la data analyse · support LaTeX personnel, révisé (32 diapositives) | [PDF révisé](https://frederic-asiani.github.io/docs/presentations/SQL-For-Data-Freddy-Asiani-2026-Revision.pdf) · [Original et sources](https://frederic-asiani.github.io/index.html#supports) |
 
 [Voir la sélection du portfolio / Featured work](https://frederic-asiani.github.io/index.html#selection) · [Portfolio EN](https://frederic-asiani.github.io/en/)
@@ -38,6 +38,8 @@ Deux présentations signées **ASIANI MUBIALA Freddy**, conçues en LaTeX Beamer
 - [British Airways · Tableau Public](https://public.tableau.com/views/ProjetbritishAirWays/Tableaudebord1) et [Global Tech Solutions · Tableau Public](https://public.tableau.com/views/GlobalTechSolutions_17383775965590/Tableaudebord1) : visualisations d'origine.
 - [Réseau bancaire · Excel](https://frederic-asiani.github.io/projets/05-analyse-bancaire-excel/) : synthèse agrégée anonymisée ; origine des données non établie, aucun registre individuel publié.
 - [Recherche et publications](https://frederic-asiani.github.io/index.html#publications) : huit travaux répertoriés sur MPRA, deux ouvrages et le profil [RePEc](https://ideas.repec.org/f/pas319.html).
+
+[Contrôles qualité des rapports Tableau](https://frederic-asiani.github.io/docs/audit-qualite-tableau.html)
 
 ## Études de cas reproductibles / Reproducible case studies
 
