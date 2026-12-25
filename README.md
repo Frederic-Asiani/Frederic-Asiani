@@ -1,4 +1,4 @@
-<p align="center"><img src="https://raw.githubusercontent.com/Frederic-Asiani/Frederic-Asiani.github.io/main/docs/github-profile/banner.svg" alt="Freddy Asiani — Data Analytics Studio | Finance & Public Policy" width="100%"></p>
+<p align="center"><img src="assets/banner.svg" alt="Freddy Asiani — Data Analytics Studio | Finance & Public Policy" width="100%"></p>
 
 <p align="center"><strong>Data Analyst certifié Google · Économiste · Finance & politiques publiques</strong><br>Kinshasa, République démocratique du Congo</p>
 
