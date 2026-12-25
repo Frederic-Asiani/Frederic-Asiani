@@ -10,7 +10,7 @@ J'explore la rencontre entre l'analyse quantitative, la finance et les politique
 
 *I turn financial and public-policy questions into reproducible analysis, clear visualisations and actionable insights.*
 
-| 10 | 5 | 30 |
+| 13 | 5 | 30 |
 | :---: | :---: | :---: |
 | projets présentés au portfolio | laboratoires SQLite interactifs | requêtes testées dans le portfolio |
 
@@ -24,6 +24,9 @@ J'explore la rencontre entre l'analyse quantitative, la finance et les politique
 
 | Domaine | Projet | Preuves et reproduction |
 | :--- | :--- | :--- |
+| Politiques publiques · Python | [Finance publique et inflation](https://github.com/Frederic-Asiani/python-macro-finance-analysis) | [Étude FMI](https://frederic-asiani.github.io/projets/09-python-macro-finance/) |
+| Finance · Excel | [Créances clients et recouvrement](https://github.com/Frederic-Asiani/excel-receivables-dashboard) | [Tableau de bord](https://frederic-asiani.github.io/projets/10-excel-recouvrement/) |
+| Politiques publiques · Excel | [Suivi des programmes publics](https://github.com/Frederic-Asiani/excel-public-policy-dashboard) | [Tableau de bord](https://frederic-asiani.github.io/projets/11-excel-programmes-publics/) |
 | Politiques publiques | [Exécution budgétaire](https://frederic-asiani.github.io/projets/07-budget-public/) | [SQL et données](https://github.com/Frederic-Asiani/Frederic-Asiani.github.io/tree/main/projets/07-budget-public) |
 | Finance | [Surveillance des transactions](https://github.com/Frederic-Asiani/banking-transaction-analytics-sql) | [Laboratoire](https://frederic-asiani.github.io/projets/01-surveillance-transactions/) |
 | Finance | [Risques de crédit](https://github.com/Frederic-Asiani/bank-credit-risk-analysis-sql) | [Laboratoire](https://frederic-asiani.github.io/projets/02-risque-credit/) |
